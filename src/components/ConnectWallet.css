@@ -1,0 +1,90 @@
+.connect-wallet-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.connect-wallet-btn {
+  background: linear-gradient(90deg, #97FCA6 0%, #F6C90F 100%);
+  border: none;
+  border-radius: 6px;
+  color: #1a1a1a;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+.connect-wallet-btn:hover {
+  background: linear-gradient(90deg, #85EB94 0%, #E4B800 100%);
+  box-shadow: 0 3px 10px rgba(151, 252, 166, 0.35);
+  transform: translateY(-1px);
+}
+
+.connect-wallet-btn:active {
+  transform: translateY(0) scale(0.98);
+  box-shadow: 0 2px 4px rgba(151, 252, 166, 0.25);
+}
+
+.balance-display {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 6px;
+  padding: 3px 6px;
+  height: 24px;
+  gap: 3px;
+}
+
+.balance-amount {
+  font-size: 12px;
+  font-weight: 500;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.balance-dropdown-btn {
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 0;
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+}
+
+.balance-dropdown-btn img {
+  width: 8px;
+  height: 8px;
+}
+
+.balance-dropdown-btn:hover {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.wallet-icon-wrapper {
+  width: 24px;
+  height: 24px;
+  border-top-right-radius: 6px;
+  border-bottom-right-radius: 6px;
+  background: linear-gradient(135deg, #97FCA6 0%, #F6C90F 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.wallet-icon-wrapper img {
+  width: 12px;
+  height: 11px;
+}

@@ -1,0 +1,71 @@
+.pair-selector {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 8px;
+  border-radius: 10px;
+  margin: 0 12px;
+  gap: 6px;
+}
+
+.pair-info-section {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex: 0 1 auto;
+  min-width: 0;
+  background-color: #1a1a1a;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.pair-details {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+
+.pair-name {
+  font-size: 12px;
+  font-weight: 500;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+.pair-leverage {
+  font-size: 12px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.5);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.pair-dropdown-btn {
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.5);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+}
+
+.pair-dropdown-btn img {
+  width: 16px;
+  height: 16px;
+}
+
+.pair-dropdown-btn:hover {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.wallet-section {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}

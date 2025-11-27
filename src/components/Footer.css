@@ -1,0 +1,113 @@
+.footer {
+  width: 100%;
+  background-color: #000000;
+  padding-bottom: 8px;
+}
+
+.trading-info {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  justify-content: center;
+}
+
+.info-badge {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 12px;
+  padding: 0 12px 12px;
+}
+
+.action-btn {
+  flex: 1;
+  height: 48px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.long-btn {
+  background: rgba(134, 239, 172, 0.15);
+  color: #86EFAC;
+}
+
+.long-btn:hover {
+  background: rgba(134, 239, 172, 0.25);
+}
+
+.long-btn:active {
+  transform: scale(0.98);
+}
+
+.short-btn {
+  background: rgba(252, 165, 165, 0.15);
+  color: #FCA5A5;
+}
+
+.short-btn:hover {
+  background: rgba(252, 165, 165, 0.25);
+}
+
+.short-btn:active {
+  transform: scale(0.98);
+}
+
+.footer-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 8px 12px;
+  background-color: #000000;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.nav-item:hover,
+.nav-item.active {
+  color: #ffffff;
+}
+
+.nav-icon {
+  font-size: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav-label {
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.home-indicator {
+  width: 134px;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 100px;
+  margin: 8px auto 0;
+}
